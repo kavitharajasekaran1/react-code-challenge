@@ -1,0 +1,44 @@
+
+
+header {
+    height: 90px;
+    background-color: black;
+    padding: 20px 30px;
+}
+
+nav {
+    display: flex;
+    align-items: center;;
+}
+
+nav > img {
+    width: 49px;
+    margin-right: 7px;
+}
+nav span {
+    color: aqua
+}
+
+main {
+    padding: 60px 30px;
+    background-color: white;
+    background-repeat: no-repeat;
+    background-position: right 65% center;
+    background-blend-mode: luminosity;
+}
+
+.fact-list {
+
+    margin-top: 46px;
+    max-width: 400px;
+
+}
+.fact-list >li {
+    padding-block: 10px;
+    line-height: 12px;
+}
+
+.fact-list >li::marker {
+    font-size: 1.4rem;
+    color:aqua
+}
