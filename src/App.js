@@ -6,6 +6,7 @@ import ProgressPage from './Pages/ProgressPage';
 import TodoList from './Pages/TodoList';
 import SearchComponent from './Components/SearchComponent/SearchComponent';
 import Challenge1 from './Components/Challenge-1/Chanllenge1';
+import Contact from './Components/Challenge-2/Challenge2';
 
 const items = ['Apple', 'Banana', 'Orange', 'Mango', 'Grapes', 'Pineapple', 'Watermelon', 'Strawberry']
 
@@ -17,7 +18,8 @@ function App() {
      {/* <Form/> */}
      {/* <TodoList/> */}
      {/* <SearchComponent items={items}/> */}
-     <Challenge1/>
+     {/* <Challenge1/> */}
+    <Contact/>
     </div>
   );
 }
